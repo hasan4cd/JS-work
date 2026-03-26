@@ -279,3 +279,18 @@ if (Number.isNaN(time24) || time24 < 0 || time24 > 2359) {
 } else {
     alert("Q7 Result: Good night!");
 }
+
+// Question 8: Calculate Discount Based on Shopping Amount
+var shoppingAmount = +prompt("Enter your shopping amount:");
+
+if (Number.isNaN(shoppingAmount) || shoppingAmount < 0) {
+    alert("Please enter a valid shopping amount.");
+} else if (shoppingAmount >= 10000) {
+    var discount = shoppingAmount * 0.10;
+    alert("You get a 10% discount of " + discount + ". Final amount: " + (shoppingAmount - discount));
+} else if (shoppingAmount >= 5000) {
+    var discount = shoppingAmount * 0.05;
+    alert("You get a 5% discount of " + discount + ". Final amount: " + (shoppingAmount - discount));
+} else {
+    alert("You get no discount. Final amount: " + shoppingAmount);
+}
